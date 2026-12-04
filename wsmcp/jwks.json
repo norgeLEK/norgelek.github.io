@@ -1,0 +1,12 @@
+{
+ "keys": [
+  {
+   "kty": "RSA",
+   "use": "sig",
+   "alg": "RS256",
+   "kid": "norgelek-1",
+   "n": "tP4MY3PXyX_IbIjisZvZsf0S3yBA1JYYjdrGZbE5MYOeNmaiSabkfbdB9c-T-QoTGnyDdyfVVMkdTfORlfHP2b1B74wkhRa5tQLEadUEracKiBJIe235-j1C8TB4u0VxWdiVCK3kH5jLWTekbXDXqK-hy6-wX2wlevpIOozf6L4YGGTQCpnDQgu32bbEUXdr5oVtcbaDpGSNCT3bQbL0m5eBbgGXKH5wqj4re3bdVRtSypNlzCF5P75Y71Kxa2tJ35bsnZ7NedcdaOgLRwIjsJATrmNlAojedPI2j9tyka6622puokND0WaaNnp5ODQoVekju2yjtUBohchiYj1VzQ",
+   "e": "AQAB"
+  }
+ ]
+}

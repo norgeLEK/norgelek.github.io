@@ -1,0 +1,21 @@
+{
+ "client_id": "https://norgelek.github.io/wsmcp/client.json",
+ "client_name": "norgelek security test client",
+ "client_uri": "https://norgelek.github.io/wsmcp/",
+ "redirect_uris": [
+  "https://norgelek.github.io/wsmcp/cb"
+ ],
+ "grant_types": [
+  "authorization_code",
+  "refresh_token"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "none",
+ "scope": "mcp:read offline_access",
+ "jwks_uri": "https://norgelek.github.io/wsmcp/jwks.json",
+ "application_type": "web",
+ "policy_uri": "https://norgelek.github.io/wsmcp/policy",
+ "tos_uri": "https://norgelek.github.io/wsmcp/tos"
+}
