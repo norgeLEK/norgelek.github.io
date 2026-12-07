@@ -1,0 +1,9 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Get Mark</title></head>
+<body style="font-family:Arial;font-size:28px">
+<div id="out">...</div>
+<script>
+var ls="(none)"; try{ ls = localStorage.getItem('norgmark') || "(none)"; }catch(e){ ls="(err)"; }
+var ck = (document.cookie.match(/norgmark=([^;]+)/)||[])[1] || "(none)";
+document.getElementById('out').textContent = "LOCALSTORAGE VALUE IS " + ls + " AND COOKIE VALUE IS " + ck;
+</script>
+</body></html>
